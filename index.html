@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudioErbas | Uygulamalar & Projeler</title>
+    <style>
+        :root {
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #0f172a;
+            --text-muted: #64748b;
+            --accent: #2563eb;
+            --accent-hover: #1d4ed8;
+            --border: #e2e8f0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3.5rem;
+            padding-top: 2rem;
+        }
+
+        .logo {
+            font-size: 2.4rem;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            margin-bottom: 0.5rem;
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        header p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 4rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.08);
+        }
+
+        .tag {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--accent);
+            background: #eff6ff;
+            padding: 0.25rem 0.6rem;
+            border-radius: 999px;
+            margin-bottom: 1rem;
+            width: fit-content;
+        }
+
+        .card h2 {
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+
+        .card-links {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 600;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            transition: background-color 0.2s;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: #ffffff;
+            flex: 1;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+        }
+
+        .btn-outline {
+            border: 1px solid var(--border);
+            color: var(--text-main);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--bg-color);
+        }
+
+        footer {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border);
+            padding-top: 2rem;
+        }
+
+        footer a {
+            color: var(--text-main);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        footer a:hover {
+            color: var(--accent);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo">Studio<span>Erbas</span></div>
+            <p>Kişisel web uygulamaları, eğitim araçları ve projeler.</p>
+        </header>
+
+        <main class="projects-grid">
+            <!-- 1. Proje: Nederlands41 -->
+            <article class="card">
+                <span class="tag">Eğitim / Dil</span>
+                <h2>Nederlands 4.1</h2>
+                <p>Hollandaca kelime, deyim ve dilbilgisi çalışmaları için hazırlanan interaktif web uygulaması.</p>
+                <div class="card-links">
+                    <a href="https://studioerbas.github.io/Nederlands41/" class="btn btn-primary" target="_blank">Uygulamayı Aç</a>
+                    <a href="https://github.com/studioerbas/Nederlands41" class="btn btn-outline" target="_blank">Kod</a>
+                </div>
+            </article>
+
+            <!-- 2. Proje: meslekler -->
+            <article class="card">
+                <span class="tag">Web Uygulaması</span>
+                <h2>Meslekler</h2>
+                <p>Mesleklerle ilgili bilgi ve pratik sunan web tabanlı uygulama.</p>
+                <div class="card-links">
+                    <a href="https://studioerbas.github.io/meslekler/" class="btn btn-primary" target="_blank">Uygulamayı Aç</a>
+                    <a href="https://github.com/studioerbas/meslekler" class="btn btn-outline" target="_blank">Kod</a>
+                </div>
+            </article>
+
+            <!-- 3. Gelecek Proje Kartı -->
+            <article class="card">
+                <span class="tag">Yakında</span>
+                <h2>Yeni Proje</h2>
+                <p>Geliştirilme aşamasında olan yeni uygulama. Çok yakında burada yayında olacak.</p>
+                <div class="card-links">
+                    <a href="#" class="btn btn-outline" style="flex: 1; opacity: 0.6; pointer-events: none;">Hazırlanıyor...</a>
+                </div>
+            </article>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 StudioErbas &middot; <a href="https://github.com/studioerbas" target="_blank">GitHub Profilim</a></p>
+        </footer>
+    </div>
+
+</body>
+</html>
